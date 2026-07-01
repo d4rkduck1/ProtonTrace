@@ -9,6 +9,10 @@ It displays:
 - fingerprint
 - public key
 
+## Output Example
+
+![ProtonTrace](./ProtonTrace_output-example.png)
+
 ## Install
 
 ```bash
